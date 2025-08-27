@@ -1,0 +1,81 @@
+table{
+    width: 800px;
+    border: solid black 1px;
+    margin: auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+td{
+    border: solid black 1px;
+    padding: 10px;
+}
+.titulo{
+    background-color: navy;
+    color: white;
+}
+.cabecalho{
+    background-color: navy;
+    color: white;
+}
+.filme{
+    background-color: blue;
+    color: white;
+}
+.obrafilme{
+    background-color: lightcoral;
+    color: white;
+}
+.ator{
+    background-color: white;
+    color: black;
+}
+.ano{
+    background-color: white;
+    color: black;
+}
+.categoriafilme{
+    background-color: lightcoral;
+    color: white;
+}
+.categoriaserie{
+    background-color: rgb(10, 111, 226);
+    color: white;
+}
+.obraserie{
+    background-color: rgb(10, 111, 226);
+    color: white;
+}
+.serie{
+    background-color: blue;
+    color: white;
+}
+.obraanimacao{
+    background-color: yellow;
+    color: black;
+}
+.categoriaanimacao{
+    background-color: yellow;
+    color:black;
+}
+.animacao{
+    background-color: blue;
+    color: white;
+}   
+.especial{
+    background-color: blue;
+    color: white;
+}
+.obraespecial{
+    background-color: purple;
+    color: white;
+}
+.categoriaespecial{
+    background-color: purple;
+}
+.rodape{
+    background-color: navy;
+    color: white;
+}
+td:hover, tr:hover{
+    background-color: rgb(116, 116, 209)
+}
